@@ -9,4 +9,5 @@
 
 im Nill/Ie, yeah
 she/him
-I do free coms if u find me on ponytown, if ur intrested u have to ask and establish a way of communication tho
+I do free coms if u find me on ponytown, if ur intrested u have to ask and establish a way of communication 
+Ps: I also make backgrounds as such in the images!!( wether u want jst the background, draw, or both) you cannot request for me to remove the mean guy text but u can request where you want it placed if background is dark its dark if background it light its light
